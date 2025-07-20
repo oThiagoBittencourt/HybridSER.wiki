@@ -17,7 +17,7 @@ Este espaço foi criado para centralizar toda a documentação, guias, padrões 
 
 * [[Guia de Nomenclatura e Fluxo de Trabalho](https://github.com/oThiagoBittencourt/HybridSER/wiki/Guia-de-Nomenclatura-e-Fluxo-de-Trabalho)]
   Padrões para branches, commits, pull requests e boas práticas
-* [[Setup do Projeto]()]
+* [[Setup do Projeto](https://github.com/oThiagoBittencourt/HybridSER/wiki/Setup-HybridSER)]
   Passo a passo para configurar o ambiente e rodar localmente
 * [[Documentação Técnica]()]
   Especificações, diagramas e descrições do sistema
