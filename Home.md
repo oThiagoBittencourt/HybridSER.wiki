@@ -19,9 +19,3 @@ Este espaço foi criado para centralizar toda a documentação, guias, padrões 
   Padrões para branches, commits, pull requests e boas práticas
 * [[Setup do Projeto](https://github.com/oThiagoBittencourt/HybridSER/wiki/Setup-HybridSER)]
   Passo a passo para configurar o ambiente e rodar localmente
-* [[Documentação Técnica]()]
-  Especificações, diagramas e descrições do sistema
-* [[Referências e Bibliografia]()]
-  Fontes acadêmicas e materiais usados no TCC
-* [[Cronograma e Planejamento]()]
-  Planejamento das etapas e entregas do projeto
