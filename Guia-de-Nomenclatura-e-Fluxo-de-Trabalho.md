@@ -1,4 +1,4 @@
-Este documento define as regras de nomenclatura e boas práticas para branches, commits e pull requests (PR) no projeto **HybridSER*, visando manter a organização e facilitar a colaboração do time.
+Este documento define as regras de nomenclatura e boas práticas para branches, commits e pull requests (PR) no projeto **HybridSER**, visando manter a organização e facilitar a colaboração do time.
 
 ---
 
@@ -58,13 +58,7 @@ chore: setup inicial do projeto com README, setup.md e flake8
 
 ## 3. Pull Requests (PR)
 
-* O título do PR deve ser claro e relacionado à tarefa.
-
-* Pode usar o título da branch como base, mas prefira um título descritivo, ex:
-
-  * "Initial project setup"
-  * "Add user login feature"
-  * "Fix button click bug"
+* O título do PR deve ser claro e relacionado à tarefa (usar o título da branch como base).
 
 * Após o merge do PR, **deletar a branch** para manter o repositório limpo.
 
