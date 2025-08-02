@@ -2,7 +2,7 @@
 
 *Investigar quais augmentations preservam as emoções e aumentam robustez.*
 
-### Entregáveis:
+Entregáveis:
 
 * [ ] Scripts com augmentations: `pitch_shift`, `time_stretch`, `add_noise`, `SpecAugment`.
 * [ ] Testes visuais e auditivos dos resultados para diferentes línguas.
@@ -16,7 +16,7 @@
 
 *Garantir que os dados de entrada são viáveis para todos os idiomas e consistentes para o treinamento.*
 
-### Entregáveis:
+Entregáveis:
 
 * [X] Script de carregamento e leitura de arquivos `.wav` com normalização do áudio.
 * [X] Extração de **MFCC, ZCR, RMS e Chromagram** com configurações ajustáveis.
@@ -29,7 +29,7 @@
 
 *Verificar a capacidade do modelo em capturar padrões emocionais com convoluções simples.*
 
-### Entregáveis:
+Entregáveis:
 
 * [X] Arquitetura CNN 1D simples com input de MFCC ou raw audio.
 * [ ] Treinamento com um subset pequeno (ex: 10% de um dataset).
@@ -43,7 +43,7 @@
 
 *Testar se a combinação melhora a detecção de padrões temporais complexos.*
 
-### Entregáveis:
+Entregáveis:
 
 * [ ] Arquitetura híbrida: CNN 1D + LSTM (ou GRU).
 * [ ] Treinamento com dataset pré-processado e augmentado.
@@ -57,7 +57,7 @@
 
 *Avaliar se o modelo treinado em um idioma funciona em outro.*
 
-### Entregáveis:
+Entregáveis:
 
 * [ ] Separação dos datasets por idioma (ex: IEMOCAP vs EMO-DB).
 * [ ] Treinamento em idioma A, teste em idioma B.
@@ -70,7 +70,7 @@
 
 *Estabelecer o conjunto de métricas mais informativo para emoções desbalanceadas.*
 
-### Entregáveis:
+Entregáveis:
 
 * [ ] Implementação de `accuracy`, `unweighted accuracy`, `f1-macro`, `confusion matrix`.
 * [ ] Relatórios para 2 modelos diferentes (ex: CNN e híbrido).
