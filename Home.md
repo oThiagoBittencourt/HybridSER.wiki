@@ -20,4 +20,4 @@ Este espaço foi criado para centralizar toda a documentação, guias, padrões 
 * [[Setup do Projeto](https://github.com/oThiagoBittencourt/HybridSER/wiki/Setup-HybridSER)]
   Passo a passo para configurar o ambiente e rodar localmente
 * [[PoCs Iniciais](https://github.com/oThiagoBittencourt/HybridSER/wiki/PoCs)]
-  Provbas de conceito do pipeline geral
+  Provas de conceito do pipeline geral
