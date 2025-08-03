@@ -45,7 +45,7 @@ Entregáveis:
 
 Entregáveis:
 
-* [ ] Arquitetura híbrida: CNN 1D + LSTM (ou GRU).
+* [ ] Arquitetura híbrida: CNN + LSTM (ou GRU).
 * [ ] Treinamento com dataset pré-processado e augmentado.
 * [ ] Avaliação com mesmas métricas anteriores.
 * [ ] Benchmark contra CNN pura.
