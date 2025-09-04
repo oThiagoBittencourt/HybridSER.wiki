@@ -22,4 +22,4 @@ Este espaço foi criado para centralizar toda a documentação, guias, padrões 
 * [[PoCs Iniciais](https://github.com/oThiagoBittencourt/HybridSER/wiki/PoCs)]
   Provas de conceito do pipeline geral
 * [[Documentação - Processamento de Dados](https://github.com/oThiagoBittencourt/HybridSER/wiki/Documentacao-do-Processamento-de-Dados)]
-  Processamento de Dados
+  Como foi realizado processos como balanceamento e aumento de dados
