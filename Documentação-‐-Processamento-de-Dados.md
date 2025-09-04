@@ -1,5 +1,3 @@
-# Documentação - Processamento de Dados
-
 ## 1. Reorganização dos Datasets e Renomeação dos Arquivos
 
 Com o objetivo de padronizar e facilitar a manipulação dos arquivos de áudio, foram realizadas as seguintes etapas:
